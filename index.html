@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<script src="arrive.js"></script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff8ec">
+<title>Meowsom Games</title>
+<meta name="description" content="เกมแมวผมบ๊อบ เล่นสบายๆ ฟรีในเบราว์เซอร์ ไม่ต้องติดตั้ง">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Meowsom Games">
+<meta property="og:description" content="เกมแมวผมบ๊อบ เล่นสบายๆ ฟรีในเบราว์เซอร์ ไม่ต้องติดตั้ง">
+<meta property="og:url" content="https://meowsomgames.github.io/">
+<meta property="og:image" content="https://meowsomgames.github.io/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Crect width='60' height='60' rx='14' fill='%23c5353a'/%3E%3Cg fill='%23fff1dc'%3E%3Cellipse cx='30' cy='39' rx='13' ry='10'/%3E%3Cellipse cx='14' cy='28' rx='5' ry='6.500'/%3E%3Cellipse cx='24' cy='18' rx='5' ry='7'/%3E%3Cellipse cx='36' cy='18' rx='5' ry='7'/%3E%3Cellipse cx='46' cy='28' rx='5' ry='6.500'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+:root{--paper:#fff8ec;--ink:#43242a;--soft:#7d534b;--red:#c5353a;--red2:#8f1f2b;--rope:#6b4a35}
+*{box-sizing:border-box;margin:0}
+body{background:var(--paper);color:var(--ink);font:500 17px/1.5 "Sukhumvit Set","IBM Plex Sans Thai","Noto Sans Thai","Leelawadee UI",Thonburi,system-ui,sans-serif;min-height:100svh;display:flex;flex-direction:column}
+header{display:flex;align-items:baseline;gap:4px 18px;flex-wrap:wrap;padding:calc(12px + env(safe-area-inset-top,0px)) max(20px,env(safe-area-inset-left,0px)) 12px}
+h1{font-size:30px;line-height:1.25;font-weight:800;color:var(--red)}
+footer{padding:12px 20px calc(12px + env(safe-area-inset-bottom,0px));font-size:15px;color:var(--soft)}
+main{flex:1;display:flex}
+a{position:relative;flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;overflow:hidden;color:inherit;text-decoration:none;transition:flex-grow .45s cubic-bezier(.2,.8,.2,1)}
+a img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--at)}
+/* a shop sign hanging from the top edge */
+.sign{position:relative;margin:34px 14px 0;width:min(330px,calc(100% - 28px));padding:14px 18px 18px;text-align:center;background:var(--paper);border:5px solid var(--red);border-radius:16px;box-shadow:0 6px 0 rgba(67,36,42,.35);transform-origin:50% -34px;transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.sign::before,.sign::after{content:"";position:absolute;bottom:calc(100% + 4px);width:4px;height:36px;background:var(--rope)}
+.sign::before{left:16%}.sign::after{right:16%}
+h2{font-size:26px;line-height:1.25;font-weight:800;color:var(--red);text-wrap:balance}
+p{text-wrap:balance}
+.sign p{margin-top:4px}
+.play{display:inline-block;margin-top:12px;padding:8px 26px;border-radius:14px;background:var(--red);color:#fff;font-weight:700;font-size:18px;box-shadow:0 4px 0 var(--red2)}
+a:focus-visible{outline:none}a:focus-visible .play{outline:3px solid var(--ink);outline-offset:4px}
+a:active .play{transform:translateY(3px);box-shadow:0 1px 0 var(--red2)}
+@media (hover:hover) and (min-width:760px) and (min-height:501px){a:hover{flex-grow:1.22}a:hover .sign{transform:rotate(-1.6deg)}}
+@media (min-width:760px) and (min-height:501px){main{min-height:600px}a+a{border-left:5px solid var(--paper)}}
+/* phones: the picture first, its sign underneath */
+@media (max-width:759px),(max-height:500px){main{display:grid;align-content:start;gap:18px;padding:4px 16px 8px}a{border-radius:18px;border:4px solid var(--red);background:var(--paper)}a img{position:static;height:auto;aspect-ratio:16/10;object-position:var(--near)}
+.sign{margin:0;width:100%;padding:12px 14px 16px;border:0;border-top:4px solid var(--red);border-radius:0;box-shadow:none;display:grid;grid-template-columns:1fr auto;gap:0 12px;text-align:left;align-items:center}.sign::before,.sign::after{display:none}.sign p{margin:0}.play{grid-column:2;grid-row:1/3;margin:0;padding:8px 18px}h2{font-size:22px}}
+/* phones held sideways: three small cards in a row */
+@media (min-width:560px) and (max-height:500px){main{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}.sign{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:8px 10px 14px}.sign p{font-size:15px;margin-bottom:8px}.play{margin-top:auto}h2{font-size:19px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><h1>Meowsom Games</h1><p>เกมแมวผมบ๊อบ เล่นสบายๆ ฟรีในเบราว์เซอร์</p></header>
+<main>
+<a href="meowsom-go/" data-save="catDelivery1" style="--at:50% 100%;--near:50% 71%"><img src="go.jpg" alt="แมวส้มผมบ๊อบสะพายตะกร้า เดินผ่านร้านดอกไม้ริมทะเลตอนเย็น"><div class="sign"><h2>Meowsom Go</h2><p>เดินส่งของให้เพื่อนบ้านริมทะเล</p><span class="play">เล่นเลย</span></div></a>
+<a href="meowsom-cafe/" data-save="meowsom-cafe-v1" style="--at:50% 62%;--near:50% 46%"><img src="cafe.jpg" alt="แก๊งแมวใส่หมวกผลไม้ยืนขายน้ำผลไม้ในสวน"><div class="sign"><h2>Meowsom Cafe</h2><p>ปลูกผลไม้ แล้วปั่นขายกับแก๊งแมว</p><span class="play">เล่นเลย</span></div></a>
+<a href="bobs-cozy-room/" data-save="bobsCozyRoom.v1" style="--at:46% 100%;--near:50% 42%"><img src="bob.jpg" alt="บ๊อบ แมวส้มใส่แว่น นั่งอยู่ในห้องนั่งเล่นตอนกลางคืน"><div class="sign"><h2>Bob's Cozy Room</h2><p>พาบ๊อบเล่นในห้อง เต้น แต่งตัว ดูทีวี</p><span class="play">เล่นเลย</span></div></a>
+</main>
+<footer>เล่นได้ทั้งมือถือและคอม เกมจะจำที่เล่นไว้ในเครื่องที่คุณใช้</footer>
+<script>
+// games on the same address share this browser's storage, so a started game can say "continue"
+for (const a of document.querySelectorAll('[data-save]')) try { if (localStorage.getItem(a.dataset.save)) a.querySelector('.play').textContent = 'เล่นต่อ'; } catch (e) {}
+</script>
+</body>
+</html>
