@@ -58,10 +58,11 @@ a:active .play{transform:translateY(3px);box-shadow:0 1px 0 var(--red2)}
 <a href="bobs-cozy-room/" data-save="bobsCozyRoom.v1" style="--at:46% 100%;--near:50% 42%"><img src="bob.jpg" alt="บ๊อบ แมวส้มใส่แว่น นั่งอยู่ในห้องนั่งเล่นตอนกลางคืน"><div class="sign"><h2>Bob's Cozy Room</h2><p>พาบ๊อบเล่นในห้อง เต้น แต่งตัว ดูทีวี</p><span class="play">เล่นเลย</span></div></a>
 </main>
 <footer><p>เล่นได้ทั้งมือถือและคอม เกมจะจำที่เล่นไว้ในเครื่องที่คุณใช้</p>
-<!--treat--><div class="treat"><p>ถูกใจเกมไหม สนับสนุนคนทำเกมได้ตามใจ</p><a href="https://ezdn.app/meowsomgame" target="_blank" rel="noopener"><svg viewBox="0 0 30 20" aria-hidden="true"><path d="M20 10c4-5 7-6 9-6-1 4-1 8 0 12-2 0-5-1-9-6z" fill="#e2803f"/><ellipse cx="12" cy="10" rx="11" ry="7.500" fill="#f39a4a"/><path d="M12 5.500c2 3 2 6 0 9M16 6c1.500 2.500 1.500 5.500 0 8" fill="none" stroke="#c9652b" stroke-width="1.600" stroke-linecap="round"/><circle cx="6.500" cy="8.500" r="1.400" fill="#43242a"/></svg>เลี้ยงขนมแมว</a></div><!--/treat--></footer>
+<!--treat--><div class="treat"><p>ถูกใจเกมไหม สนับสนุนคนทำเกมได้ตามใจ</p><a href="https://ezdn.app/meowsomgame" data-goatcounter-click="support-button" data-goatcounter-title="กดปุ่ม เลี้ยงขนมแมว" target="_blank" rel="noopener"><svg viewBox="0 0 30 20" aria-hidden="true"><path d="M20 10c4-5 7-6 9-6-1 4-1 8 0 12-2 0-5-1-9-6z" fill="#e2803f"/><ellipse cx="12" cy="10" rx="11" ry="7.500" fill="#f39a4a"/><path d="M12 5.500c2 3 2 6 0 9M16 6c1.500 2.500 1.500 5.500 0 8" fill="none" stroke="#c9652b" stroke-width="1.600" stroke-linecap="round"/><circle cx="6.500" cy="8.500" r="1.400" fill="#43242a"/></svg>เลี้ยงขนมแมว</a></div><!--/treat--></footer>
 <script>
 // games on the same address share this browser's storage, so a started game can say "continue"
 for (const a of document.querySelectorAll('[data-save]')) try { if (localStorage.getItem(a.dataset.save)) a.querySelector('.play').textContent = 'เล่นต่อ'; } catch (e) {}
 </script>
+<script data-goatcounter="https://meowsomgame.goatcounter.com/count" data-goatcounter-settings='{"path":"/"}' async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
